@@ -2,12 +2,12 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Tornado',de,Hazard,#fc0307,#c72426,1,0.0906744623442771
 'Sturm Bäume',de,Impacts,#fc8505,#cf7c23,1,0.0504983763629514
 'Orkan',de,Hazard,#fc0307,#c72426,1,0.0274551532774433
-'Sturm Klimawandel',de,Causes,#2326cf,#242573,1,0.0249405959381642
 'Sturm Tote',de,Impacts,#fc8505,#cf7c23,1,0.0249314195429694
+'Sturm Klimawandel',de,Causes,#2326cf,#242573,1,0.02329973154743957
 'Sturm Vorhersage',de,Mitigation,#48a82d,#3fd914,1,0.0100993166798647
 'Sturm Windstärke',de,Hazard,#fc0307,#c72426,1,0.0048468937304299
 'Sturm Erwärmung',de,Causes,#2326cf,#242573,1,0.0017064169232608
-'Downburst',de,Hazard,#fc0327,#c72446,1,0.0007875280864945999
+'Downburst',de,Hazard,#fc0327,#c72446,1,0.0007875280864945
 'Tornado Erwärmung',de,Causes,#2326cf,#242573,1,0.0001040292347481
 'Sturmtag',de,Hazard,#ec0827,#c72426,1,5.5814677351742325e-09
 'Warnsystem Tornado',de,Mitigation,#48a82d,#3fd914,1,3.8207309945425694e-09
